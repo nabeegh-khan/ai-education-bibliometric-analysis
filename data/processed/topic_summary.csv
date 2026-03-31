@@ -1,0 +1,28 @@
+topic_id,topic_label,paper_count,mean_sentiment,mean_citations,peak_year
+0,AI in Education & Learning,923,0.764,341.7,2023
+1,Digital Transformation & Industry 4.0,566,0.731,321.3,2020
+2,Digital Health & Healthcare Systems,196,0.853,325.5,2023
+3,LLMs & ChatGPT in Clinical Settings,186,0.635,364.1,2023
+4,"AI Ethics, Fairness & Algorithmic Decision-Making",172,0.444,342.5,2020
+5,Machine Learning Methods & Algorithms,115,0.647,649.0,2021
+6,IoT & Edge Computing Networks,111,0.778,385.5,2020
+7,Medical Image Analysis & Deep Learning,90,0.544,319.7,2020
+8,Renewable Energy & Smart Grids,89,0.733,285.8,2021
+9,Drug Discovery & Molecular AI,78,0.71,338.6,2021
+10,Metaverse & Virtual Reality,71,0.742,294.9,2022
+11,Human-Robot Interaction & Social Robotics,61,0.599,317.2,2020
+12,Blockchain Technology & Security,57,0.93,301.9,2019
+13,Pandemic Surveillance & Vaccine Hesitancy,55,0.11,259.7,2020
+14,Emotion Recognition & Affective Computing,55,0.652,274.0,2019
+15,Neuromorphic & Flexible Electronics,55,0.75,253.1,2021
+16,AI in Agriculture & Food Systems,53,0.826,261.2,2023
+17,Antimicrobial Resistance & Genomic Epidemiology,51,0.582,324.0,2024
+18,Smart Cities & Urban Sustainability,48,0.972,295.4,2020
+19,Cybersecurity & Threat Detection,45,0.169,251.4,2020
+20,Wearable Health Monitoring,39,0.656,274.0,2023
+21,Cardiovascular Disease & Chronic Illness,39,0.288,421.2,2023
+22,Computer Vision & Sign Recognition,36,0.757,637.7,2018
+23,Cancer Immunotherapy & Biomarkers,35,0.008,447.0,2023
+24,Diabetes Prediction & Clinical ML,35,0.513,325.7,2021
+25,Autonomous Vehicles & Traffic Systems,34,0.567,252.4,2020
+26,Plant Disease Detection & Precision Agriculture,31,0.842,242.8,2020
